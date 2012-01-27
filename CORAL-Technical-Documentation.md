@@ -14,7 +14,7 @@ delete privileges only (no create table privileges).  This “coral” user shou
 The CORAL modules are heavily data-driven.  As a result we have provided an initial “snapshot” of our 
 data which will be inserted when the MySQL tables are created.  Most of this data may be edited 
 through the front-end if desired – refer to the user guide for more information. 
-For data models and the MySQL Workbench file, refer to http://erm.library.nd.edu/documentation.html  
+For data models and the MySQL Workbench file, refer to http://erm.library.nd.edu/documentation  
 
 ### Server-side scripting 
 
