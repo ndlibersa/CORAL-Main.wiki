@@ -23,34 +23,31 @@ running PHP 5, be sure to install using the web installation script since it wil
 Installation section, below. 
 
 ### Authentication 
-At the current time, CORAL only ties in to your university/library’s authentication system.  The 
-authentication tie-in is required for CORAL since all users are given specific privilege levels (for more on 
-privilege levels refer to the user guide).   
+Authentication is required for CORAL since all users are given specific privilege levels (for more on
+privilege levels refer to the user guide). CORAL has two choices for authentication – either to tie in to
+your university/library’s authentication system or to install the CORAL Authentication Module. For more
+information on the CORAL Authentication module, please refer to the Authentication Documentation on
+CORAL’s documentation site.
 
-You will need to know the Server Variable name to use within PHP.  This is a setting within 
-configuration.ini called “remoteAuthVariableName” which will be set in the installation process (see 
-Installation, below).    The remoteAuthVariableName indicates the PHP server variable name that is set
-in apache upon authentication and so CORAL will recognize the user's login.  Different server setups may 
-have different variable names.  Assuming you're using an authentication system already, you can do a 
-phpinfo script to see if this variable is being set and what it is.  (just make a .php file and put `<?php 
-phpinfo(); ?>` in it  ) Probably the easiest way to find the variable name would be to search for your user 
-ID. 
+To utilize your library’s existing authentication system, you will need to know the Server Variable name
+to use within PHP. This is a setting within configuration.ini called “remoteAuthVariableName” which will
+be set in the installation process (see Installation, below). The remoteAuthVariableName indicates the
+PHP server variable name that is set in apache upon authentication and so CORAL will recognize the
+user's login. Different server setups may have different variable names. Assuming you're using an
+authentication system already, you can do a phpinfo script to see if this variable is being set and what it is. (just make a .php file and put <?php phpinfo(); ?> in it ) Probably the easiest way to find the variable
+name would be to search for your user ID.
 
-If you don't have an authentication system, we would recommend subscribing to the listserv and looking at
-the archives to see how other institutions have made it work.  Also we are developing an authentication 
-module and an announcement will be made to the list once that is available.  Refer to the 
-erm.library.nd.edu website for instructions on joining the listserv. 
+If you still have problems using your existing authentication system, we would recommend subscribing
+to the listserv and looking at the archives to see how other institutions have made it work, or searching the forum.
+As a last resort, each module has ‘user.php’ in the root directory which can be modified to retrieve your
+users’ login ID.
 
-As a last resort, each module has ‘user.php’ in the root directory which can be modified to retrieve your 
-users’ login ID.  And as a very last resort to that – you can hardcode the login ID, but this would result in 
-only having one user and one permission level for all users. 
+Also, the .htaccess file should require your authentication system, or you should have another way to
+require authentication. If you have questions about this, contact your system administrator.
+CORAL has limited use directly with LDAP. Within all of the modules (except for Licensing) any user
+allowed by the .htaccess may visit the site; if LDAP has been set up in the configuration.ini it will display
+their name in the upper right hand corner. This connection is optional.
 
-Also, the .htaccess file should require your authentication system, or you should have another way to 
-require authentication.  If you have questions about this, contact your system administrator. 
-
-CORAL has limited use directly with LDAP.  Within all of the modules (except for Licensing) any user 
-allowed by the .htaccess may visit the site; if LDAP has been set up in the configuration.ini it will display 
-their name in the upper right hand corner.  This connection is optional. 
 
 ## Application Architecture 
 CORAL is written using object oriented code.  All classes and configuration are defined under the 
