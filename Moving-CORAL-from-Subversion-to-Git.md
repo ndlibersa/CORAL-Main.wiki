@@ -28,3 +28,6 @@ Now it's time to get the new Git-enabled module working!  There are several file
 6. Copy over any changes you made to the directory.php, such as customizing the date or payment formats.
 7. Test that your new module is working by visiting it in the browser.  For example, if your existing resources module is located at http://example.com/coral/resources, you would visit http://example.com/coral/resourcesgit (if you followed the naming from step 1)
 8. Rename the module directories.  We highly recommend maintaining a copy of the old subversion directory for a time, to make sure you do not lose any customizations. Rename the existing "resources" directory to "resourcessvn", and then rename "resourcesgit" to "resources".
+
+# 4. Breathe a sigh of relief
+Hopefully everything is now working!  If not, feel free to visit our forums at http://erm.library.nd.edu/forum and post your questions.
