@@ -22,7 +22,7 @@ Now it's time to get the new Git-enabled module working!  There are several file
 
 1. Move the Git version to your webserver.  If you have the resources module on your webserver located at "coral/resources" we recommend putting the new module at "coral/resourcesgit" for now.
 2. Copy admin/configuration.ini from the old module to the new.
-3. Copy the contents of the attachments directories from the old module to the new.  This will be the directories such as "attachments" for resources, and both "attachments" and "documents" for the licensing module.
+3. Copy the contents of the attachments directories from the old module to the new.  This will be the directories such as "attachments" for the resources module, "archive" for the usage module, and both "attachments" and "documents" for the licensing module.
 4. Ensure the attachments directories of the new module are writable by your web server.
 5. Copy over any changes you made to the email formats, located in /admin/emails
 6. Copy over any changes you made to the directory.php, such as customizing the date or payment formats.
