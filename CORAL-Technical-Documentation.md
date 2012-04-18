@@ -8,7 +8,7 @@
 
 ### Database
  
-CORAL runs with a MySQL backend.  Each CORAL module uses its own MySQL schema.  The recommended format for schema name is “coral_MODULENAME_prod”, e.g. “coral_resources_prod”.  Since the database name is set in the configuration.ini file this name can be easily changed. For security purposes it is recommended to have a “coral” user which has select, insert, update and 
+CORAL runs with a MySQL 5 backend.  Each CORAL module uses its own MySQL schema.  The recommended format for schema name is “coral_MODULENAME_prod”, e.g. “coral_resources_prod”.  Since the database name is set in the configuration.ini file this name can be easily changed. For security purposes it is recommended to have a “coral” user which has select, insert, update and 
 delete privileges only (no create table privileges).  This “coral” user should have access to all CORAL databases for inter-operability. 
 
 The CORAL modules are heavily data-driven.  As a result we have provided an initial “snapshot” of our 
