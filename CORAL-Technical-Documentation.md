@@ -221,7 +221,7 @@ open URL.
     1. remoteAuthVariableName= - This is the server variable used by php to determine the 
 user authorized to log in.  For example, we use $HTTP_SERVER_VARS['REMOTE_USER'] , 
 $_SERVER['PHP_AUTH_USER'], or $_SERVER['WEBAUTH_USER'] may be other names.  
-    1. [resources only] defaultsort= - Changes the default sort order for the resources.  Example: defaultsort=\"TRIM(LEADING 'THE ' FROM UPPER(R.titleText)) asc\"  It is 
+    1. [resources only] defaultsort=-Changes the default sort order for the resources.  Example: defaultsort=\"TRIM(LEADING 'THE ' FROM UPPER(R.titleText)) asc\"  It is 
 optional.  
 3. Under [database] 
     1. type=mysql -currently only MySQL is supported but other database types could be 
