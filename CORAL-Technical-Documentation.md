@@ -220,7 +220,9 @@ on the formula defined in the admin tab.  Valid values are Y/N.
 open URL. 
     1. remoteAuthVariableName= - This is the server variable used by php to determine the 
 user authorized to log in.  For example, we use $HTTP_SERVER_VARS['REMOTE_USER'] , 
-$_SERVER['PHP_AUTH_USER'], or $_SERVER['WEBAUTH_USER'] may be other names.   
+$_SERVER['PHP_AUTH_USER'], or $_SERVER['WEBAUTH_USER'] may be other names.  
+    1. [resources only] defaultsort= - Changes the default sort order for the resources.  Example: defaultsort=\"TRIM(LEADING 'THE ' FROM UPPER(R.titleText)) asc\"  It is 
+optional.  
 3. Under [database] 
     1. type=mysql -currently only MySQL is supported but other database types could be 
 supported if modifications to the generic database classes are made 
