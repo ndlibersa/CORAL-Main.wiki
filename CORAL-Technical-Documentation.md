@@ -301,7 +301,7 @@ Versioning will happen when there is a database structure change or configuratio
 When performing upgrades your configuration file (/admin/configuration.ini) should always be backed 
 up first so that when you check out the new code you are sure to not overwrite it. 
 
-After you have checked out the new code through SVN, there will be a file called UPGRADE_README in 
+After you have checked out the new code through GitHub, there will be a file called UPGRADE_README in 
 the install directory which will detail the database changes and configuration changes incorporated in
 that version change. 
 
