@@ -8,14 +8,14 @@ Current members are as follows. [as of 2/20/2013]
 
 * Robin Schaaf, Notre Dame (Developer)
 * Jaron Kennel, Notre Dame (Developer)
-* Lauren Ajamie, Notre Dame
-* Monica Moore, Notre Dame
+* Lauren Ajamie, Notre Dame (Electronic Resources Librarian)
+* Monica Moore, Notre Dame (Electronic Resources Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Remington Steed, Calvin College (Developer)
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library
-* Benjamin Heet, NCSU
+* Benjamin Heet, NCSU (Electronic Resources Librarian)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
