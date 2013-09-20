@@ -174,9 +174,7 @@ maintenance.
 
 **Resource Type**: In the “Add New Resource” window, the resource type field is optional, but provides 
 additional context and is customizable through the admin page. Values might include: eBooks, Multi-media,
-Periodicals, Reference, and Research Databases. 
-
-**Subject**:
+periodicals, Reference, and Research Databases.
 
 **Terms**: Refers to the conditions of a licensing agreement, which a library might have with an 
 organization regarding a particular journal title.
