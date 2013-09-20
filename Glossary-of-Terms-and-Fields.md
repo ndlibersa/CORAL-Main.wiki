@@ -1,4 +1,4 @@
-This glossary is a work in progress and is based on work done by the Calvin College Hekman Library, Fenway Libraries Online and the Steering Committee.. 
+This glossary is a work in progress and is based on work done by the Calvin College Hekman Library, Fenway Libraries Online and the Steering Committee.
 
 **Access**: When a user selects a Resource Record in the Resources Module, Access is the third tab on 
 the record. This tab displays the Authentication Type, Access Method, Storage Location, Coverage, 
