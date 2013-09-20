@@ -176,7 +176,7 @@ maintenance.
 additional context and is customizable through the admin page. Values might include: eBooks, Multi-media,
 Periodicals, Reference, and Research Databases. 
 
-**Subject:
+**Subject**:
 
 **Terms**: Refers to the conditions of a licensing agreement, which a library might have with an 
 organization regarding a particular journal title.
