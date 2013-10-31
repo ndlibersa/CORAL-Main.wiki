@@ -1,0 +1,1 @@
+Import/dataloader scripts are available at https://github.com/hektech/coral-import-scripts. These are perl scripts used for loading resource records along with related organizations. Questions can be sent to coral-admin@listserv.nd.edu. Thank you to Remington Steed (Hekman Library, Calvin College) for creating and sharing these scripts.
