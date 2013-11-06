@@ -164,7 +164,7 @@ Install database tables
 
 1. Create new database schema (recommended name is coral_modulename_prod) 
 2. Open SQL file in /coral/modulename/install/create_tables_data.sql and replace 
-_DATABASE_NAME_ with your new database schema name 
+\_DATABASE_NAME_ with your new database schema name 
 3. Run SQL file 
 4. Manually add an admin user into User table – this is required for the first person to administer 
 users.   
@@ -181,8 +181,8 @@ Update /admin/configuration.ini
 1. Rename /admin/configuration_sample.ini to /admin/configuration.ini 
 2. Under [settings] 
     1. organizationsModule=, cancellationModule=, licensingModule=, resourcesModule=, 
-usageModule= – These switches defines whether you have the other CORAL modules 
-installed and would like the interoperability turned on.  The switch will also turn on/off the link to other modules (the Change Module drop down menu in the upper right hand corner).  Valid values are Y or N.  Inter-operability currently 
+usageModule= – These switches define whether you have the other CORAL modules 
+installed and would like the interoperability turned on.  The switch will also turn on/off the link to other modules (the Change Module drop down menu in the upper right-hand corner).  Valid values are Y or N.  Inter-operability currently 
 occurs between: 
         1. Resources to Licensing and Organizations 
         1. Organizations and Licensing (both directions) 
@@ -218,7 +218,7 @@ on the formula defined in the admin tab.  Valid values are Y/N.
 open URL. 
     1. remoteAuthVariableName= - This is the server variable used by php to determine the 
 user authorized to log in.  For example, we use $HTTP_SERVER_VARS['REMOTE_USER'] , 
-$_SERVER['PHP_AUTH_USER'], or $_SERVER['WEBAUTH_USER'] may be other names.  
+$\_SERVER['PHP_AUTH_USER'], or $\_SERVER['WEBAUTH_USER'] may be other names.  
     1. [resources only] defaultsort=-Changes the default sort order for the resources.  Example: defaultsort=\"TRIM(LEADING 'THE ' FROM UPPER(R.titleText)) asc\"  It is 
 optional.  
 3. Under [database] 
