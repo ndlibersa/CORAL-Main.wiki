@@ -1,6 +1,8 @@
 **SUSHI Tools and Guides**
 
-The NISO [SUSHI Tools and Other Aids](http://www.niso.org/workrooms/sushi/tools/)page is recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
+The NISO [SUSHI Tools and Other Aids](http://www.niso.org/workrooms/sushi/tools/) page is recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
+
+**Confirmed Providers**
 
 The following providers have been tested and confirmed to work with the SUSHI functionality in the Usage Statistics Module.
 
