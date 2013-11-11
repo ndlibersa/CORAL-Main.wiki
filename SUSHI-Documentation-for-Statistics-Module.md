@@ -1,6 +1,8 @@
-**SUSHI Tools and Guides**
+**Recommended Reading**
+The following pages are recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
 
-The NISO [SUSHI Tools and Other Aids](http://www.niso.org/workrooms/sushi/tools/) page is recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
+* [NISO SUSHI Tools and Other Aids](http://www.niso.org/workrooms/sushi/tools/)
+* [SUSHI Starters Project](http://cclibweb-4.dmz.cranfield.ac.uk/projects/sushistarters/)
 
 **Confirmed Providers**
 
