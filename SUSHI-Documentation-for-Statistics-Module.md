@@ -1,3 +1,6 @@
+SUSHI Tools and Guides
+The page is recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
+
 The following providers have been tested and confirmed to work with the SUSHI functionality in the Usage Statistics Module.
 
 * ACS Publications
