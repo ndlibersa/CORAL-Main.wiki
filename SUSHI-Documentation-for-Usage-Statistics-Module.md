@@ -3,8 +3,10 @@ The following providers have been tested and confirmed to work with the SUSHI fu
 * ACS Publications
 * American Public Health Association
 * Annual Reviews
+* BioOne
 * Cambridge Journals Online
 * Edinburgh University Press
+* Elsevier
 * ESA Journals
 * Guilford Publications Inc
 * HighWire Press
@@ -12,8 +14,10 @@ The following providers have been tested and confirmed to work with the SUSHI fu
 * IOPscience
 * MIT Press Journals
 * MLA Journals
+* MPS Insights
 * Nature
 * Oxford Journals
 * Project Euclid
+* Springer
 
 Please let us know if you have tested and confirmed a working configuration for any other providers.
