@@ -129,12 +129,11 @@ suffix
     * Set – sets a value
 
 ## Installation 
-Installation  can occur in one of two ways – either through the web installation script or manually.  Web 
-installation will provide advantages over manual because will check MySQL privileges and PHP version. 
+Installation can occur in one of two ways – either through the web installation script or manually.  Web 
+installation will provide advantages over manual installation because it will check MySQL privileges and PHP version.
 
-When you first download the scripts, it is recommended to place each one into a parent coral directory
-if your server is sharing space with other applications.  This is optional but it helps group all of the coral 
-applications together. 
+When you first download the scripts, it is recommended to place each one into a parent `/coral/` directory
+if your server is sharing space with other applications.  This is optional but it helps group all of the coral applications together. 
 
 For example you may have:  
 ```
@@ -146,6 +145,8 @@ For example you may have:
 /coral/auth/
 ```
 
+**NOTE:** You will need to copy the CORAL-Main module files directly into the `/coral/` directory. This will provide an `index.php` file which displays links to the modules you have installed.
+
 Depending on whether the module allows you to upload attachments or documents you may also need 
 to `chmod 777` some directories:  
 For Licensing – both `/licensing/attachments/` and `/licensing/documents/` directories  
@@ -156,8 +157,9 @@ For Resources – `/resources/attachments/`
 Under each module directory, visit `http://.../coral/modulename/install/` and follow instructions on the 
 screen.
 
-** Installation Notes: 
+**Installation Notes:**
 * There is a separate install for each module
+* The CORAL-Main module does not have an installation script. You simply need to copy the module files into the parent `/coral/` directory.
 * If you need to re-run installation for any reason you can do so **but it will remove any data in the 
 database and reset to original data load!** 
 * Be sure to remove the `/install/` directory once installation is complete
