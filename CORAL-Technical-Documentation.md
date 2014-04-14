@@ -262,7 +262,8 @@ Name of the field that LDAP uses for last name – for us it’s “sn”
 1. For security reasons, remove the `/install/` directory once the installation is complete
 1. If you are using an external authentication system, you will need to require it in the `/coral/[module_name]/.htaccess` file
 1. If you are installing more than one module for interoperability you may see errors from either 
-side until both modules are installed. 
+side until both modules are installed.
+1. Join the listserv used for product updates, support, and general discussion by sending an email to listserv@listserv.nd.edu. Leave the subject line blank and include 'SUBSCRIBE CORAL-ERM Your Name' in the body; ex. SUBSCRIBE CORAL-ERM John Smith.
 
 ## Resources Alerts Scheduling 
 The Resources module includes a script called `sendAlerts.php` that can be run nightly to send out 
