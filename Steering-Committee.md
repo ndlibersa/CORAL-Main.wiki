@@ -4,18 +4,16 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 2/20/2013]
+Current members are as follows. [as of 6/13/2014]
 
 * Robin Schaaf, Notre Dame (Developer)
-* Jaron Kennel, Notre Dame (Developer)
-* Lauren Ajamie, Notre Dame (Electronic Resources Librarian)
-* Monica Moore, Notre Dame (Electronic Resources Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Remington Steed, Calvin College (Developer)
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library
 * Benjamin Heet, NCSU (Electronic Resources Librarian)
+* Magnus Norberg, LTU (Digital Services Librarian)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
