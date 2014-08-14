@@ -10,9 +10,12 @@ The following pages are recommended reading for anyone new to setting up the SUS
 The following providers have been tested and confirmed to work with the SUSHI functionality in the Usage Statistics Module.
 
 * ACS Publications
+* Allen Press Pinnacle
 * American Public Health Association
+* Ammons Journals
 * Annual Reviews
 * BioOne
+* BOPI
 * Cambridge Journals Online
 * Edinburgh University Press
 * Elsevier
@@ -21,12 +24,18 @@ The following providers have been tested and confirmed to work with the SUSHI fu
 * HighWire Press
 * Informa Pharmaceutical Science
 * IOPscience
+* LexisNexis
 * MIT Press Journals
 * MLA Journals
 * MPS Insights
 * Nature
+* NewsBank
 * Oxford Journals
+* Oxford Reference
 * Project Euclid
+* Salem Online
+* Scitation
 * Springer
+* Taylor and Francis
 
 Please let us know if you have tested and confirmed a working configuration for any other providers.
