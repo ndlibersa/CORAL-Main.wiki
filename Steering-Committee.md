@@ -4,7 +4,7 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 6/13/2014]
+Current members are as follows. [as of 11/14/2014]
 
 * Robin Schaaf, Notre Dame (Developer)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
@@ -15,6 +15,7 @@ Current members are as follows. [as of 6/13/2014]
 * Benjamin Heet, NCSU (Electronic Resources Librarian)
 * Magnus Norberg, LTU (Digital Services Librarian)
 * Steve Oberg, Wheaton College (Assistant Professor of Library Science)
+* Kelly Drake, Fenway Libraries Online (Systems Librarian
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
