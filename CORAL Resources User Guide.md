@@ -4,7 +4,7 @@ v1.0 uploaded 11/6/14 kd
 
 ##About CORAL Resources
 
-A component ![CORAL logo](http://github.com/ndlibersa/CORAL-Main/wiki/images/coral-icon.jpg) of Hesburgh Libraries locally developed ERM, CORAL Resources aids in the management of the electronic resource workflow from the initial request through the acquisition process and into ongoing support and maintenance. CORAL Resources supports the completion of these workflow processes with a convenient task-based queue in which automated email alerts indicate to staff when new tasks are available. 
+A component ![CORAL logo](//github.com/ndlibersa/CORAL-Main/wiki/images/coral-icon.jpg) of Hesburgh Libraries locally developed ERM, CORAL Resources aids in the management of the electronic resource workflow from the initial request through the acquisition process and into ongoing support and maintenance. CORAL Resources supports the completion of these workflow processes with a convenient task-based queue in which automated email alerts indicate to staff when new tasks are available. 
 
 
 ***
