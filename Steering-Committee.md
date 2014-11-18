@@ -11,7 +11,7 @@ Current members are as follows. [as of 11/14/2014]
 * Doug Hahn, Texas A&M (Developer)
 * Remington Steed, Calvin College (Developer)
 * Katherine Swart, Calvin College (Collection Development Librarian)
-* Emma Cryer, Duke Medical Center Library
+* Emma Cryer, Duke Medical Center Library (Associate Director)
 * Benjamin Heet, TRLN (Technology Program Officer)
 * Magnus Norberg, LTU (Digital Services Librarian)
 * Steve Oberg, Wheaton College (Assistant Professor of Library Science)
