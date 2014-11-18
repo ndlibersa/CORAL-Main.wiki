@@ -12,10 +12,11 @@ Current members are as follows. [as of 11/14/2014]
 * Remington Steed, Calvin College (Developer)
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library
-* Benjamin Heet, NCSU (Electronic Resources Librarian)
+* Benjamin Heet, TRLN (Technology Program Officer)
 * Magnus Norberg, LTU (Digital Services Librarian)
 * Steve Oberg, Wheaton College (Assistant Professor of Library Science)
-* Kelly Drake, Fenway Libraries Online (Systems Librarian
+* Kelly Drake, Fenway Libraries Online (Systems Librarian)
+* Paul Poulain, BibLibre
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
