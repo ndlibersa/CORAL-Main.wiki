@@ -4,7 +4,7 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 11/14/2014]
+Current members are as follows. [as of 2/20/2015]
 
 * Robin Schaaf, Notre Dame (Developer)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
