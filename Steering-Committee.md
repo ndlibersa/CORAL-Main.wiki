@@ -16,9 +16,9 @@ Current members are as follows. [as of 2/20/2015]
 * Magnus Norberg, LTU (Digital Services Librarian)
 * Steve Oberg, Wheaton College (Assistant Professor of Library Science)
 * Kelly Drake, Fenway Libraries Online (Systems Librarian)
-* Paul Hoffman, Fenway Libraries Online
+* Paul Hoffman, Fenway Libraries Online (Developer)
 * Paul Poulain, BibLibre
-* Matthias Meusburger, BibLibre
+* Matthias Meusburger, BibLibre (Developer)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
