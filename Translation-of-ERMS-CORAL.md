@@ -1,5 +1,5 @@
 # Translation of ERMS CORAL
-All modules of this ERMS will be translated with the tool **GNU gettext** to continue with the use of free software. **GNU gettext** use _internationalization_ and _localization_ to display adapted information to the language required for the user.
+All modules of this ERMS can be translated with the tool **GNU gettext** to continue with the use of free software. **GNU gettext** use _internationalization_ and _localization_ to display adapted information to the language required for the user.
 The _internationalization_ is how the application is made to support multiple languages and the _localization_ is how the application is adapted to the language required for the user.
 
 ## Programming languages supported
@@ -39,7 +39,7 @@ Example: locale **/** fr_FR **/** LC_MESSAGES **/** messages.po
 
 **Note:** This structure must be in the root folder of the application
 
-### How obtain the strings?
+### How to obtain the strings?
 
 This is easy you must change the string with this structure, this exemple use PHP:
 
@@ -52,4 +52,4 @@ The structure is not complicated only use `_("string")`.
 ## Implemented in CORAL
 In the ERMS CORAL you can find a new dropdown to change the language, now is supported French and English, the language is automatically identified by CORAL but you can change the language if you prefer.
 
-All module of CORAL has the dropdown in the right side, only the module "auth" and "reports" are the dropdown in the bottom side.
+Some modules of CORAL have the dropdown in the top-right on the page because this is visible for the user to change the language without interfering with the content of each page, only the module "auth" and "reports" are the dropdown in the bottom side because in the right side interfering with the dynamic content of these modules.
