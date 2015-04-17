@@ -3,15 +3,7 @@ All modules of this ERMS can be translated with the tool **GNU gettext** to cont
 The _internationalization_ is how the application is made to support multiple languages and the _localization_ is how the application is adapted to the language required for the user.
 
 ## Programming languages supported
-This tool is used to translate applications in different programming languages, for example:
-* **PHP**
-* Java
-* PERL
-* C
-* Python
-* C#
-* Shell
-* and more (you can find all programming languages [here](https://www.gnu.org/software/gettext/manual/gettext.html#Translators-for-other-Languages)).
+This tool is used to translate applications in different programming languages (you can find all programming languages [here](https://www.gnu.org/software/gettext/manual/gettext.html#Translators-for-other-Languages)).
 
 ## How it works?
 We use the files **.po** which contains all strings to translate and the files **.mo**, these files are binaries which are used for the machine to translate the application, both files have all strings but in different languages, understandable for each user (human and machine).
@@ -49,7 +41,15 @@ to
 
 The structure is not complicated only use `_("string")`.
 
-## Implemented in CORAL
-In the ERMS CORAL you can find a new dropdown to change the language, now is supported French and English, the language is automatically identified by CORAL but you can change the language if you prefer.
+## Implementation in CORAL
+The implementation of i18n in Coral will use all those tools.
+Here are the steps:
+* Update all strings in php files to add the _(). Many patches, just containing this change everywhere will be submitted. Each patch can be merged independently. without anything else, those patches change nothing at all: the interface will still be in english
+* generate the .po A tool like poedit can generate them easily.
+* add a way to handle language selection. We propose to have it on the login page and also on each module, next to the module selection (top-right). For now French and English are supported. It's easy to add a new language. A next improvement (that we expect to do in before june) will be to retrieve langages from the list of po files.
+* last point to solve: messages that are retrieved through javascript/ajax: they are not detected by poedit. We're still investigating how to solve this problem, there are different options, none of them looking good and easy for now.
 
-Some modules of CORAL have the dropdown in the top-right on the page because this is visible for the user to change the language without interfering with the content of each page, only the module "auth" and "reports" are the dropdown in the bottom side because in the right side interfering with the dynamic content of these modules.
+2 additional comments:
+* The default language is automatically identified by CORAL but you can change the language if you prefer.
+
+* Most modules of CORAL have the language chooser at the top-right on the page because this is visible for the user to change the language without interfering with the content of each page. For "auth" and "reports" the dropdown is at the bottom side because the top would be interfering with the dynamic content of these modules.
