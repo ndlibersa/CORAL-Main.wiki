@@ -1,7 +1,7 @@
 # workflow restarting (yearly renewal)
-**Question: ** My intention was to set up a workflow for renewals that could be completed and then restarted the next year. We’ve been able to set up and successfully use a workflow for this, but I don’t see any way to begin it again in subsequent years. Am I missing something or are the workflows only set up to be once and done?
+_Question:_ My intention was to set up a workflow for renewals that could be completed and then restarted the next year. We’ve been able to set up and successfully use a workflow for this, but I don’t see any way to begin it again in subsequent years. Am I missing something or are the workflows only set up to be once and done?
 
-**Answer: ** This is a known difference between how the system was designed and how many people are using it.
+_Answer:_ This is a known difference between how the system was designed and how many people are using it.
 
 Two workarounds:
 
