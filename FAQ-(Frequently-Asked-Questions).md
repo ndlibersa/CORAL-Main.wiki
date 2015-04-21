@@ -3,7 +3,9 @@
 **Answer: **This is a known difference between how the system was designed and how many people are using it.
 Two workarounds.
 * First, there is the technical way: “If you have access to the databases, using mysql you can change the statusID number. 
+
 > update Resource set statusID = '1' where resourceID=NNN;
 
 I believe "1" is not complete and "2" is complete.  You'd need to use the resourceID of your resource. You can find that in the url of the resource page. ” (from an email Kelly Drake sent on May 19, 2014)
+
 * Second, there is the non-technical way: Until the last step in your workflow has been marked as complete, you can click “restart workflow.”  People simply leave the last step incomplete until the next year, then click “restart workflow.”
