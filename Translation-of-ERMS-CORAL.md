@@ -41,6 +41,16 @@ to
 
 The structure is not complicated only use `_("string")`.
 
+### Install GNU gettext in PHP
+
+You should install the option "gettext" in your server, because for default is not found, but most of hostings have installed this option.
+If you use a server with Debian, you can install gettext like this:
+
+`sudo apt-get install php-gettext`
+
+Another option ti install this, is rebuild PHP with the option --with-gettext[=DIR] where DIR is the gettext install directory, defaults to /usr/local.
+[Install GNU gettext in PHP](http://php.net/manual/en/gettext.installation.php).
+
 ## Implementation in CORAL
 The implementation of i18n in Coral will use all those tools.
 Here are the steps:
