@@ -48,7 +48,7 @@ If you use a server with Debian, you can install gettext like this:
 
 `sudo apt-get install php-gettext`
 
-Another option ti install this, is rebuild PHP with the option --with-gettext[=DIR] where DIR is the gettext install directory, defaults to /usr/local.
+Another option to install this, is rebuild PHP with the option --with-gettext[=DIR] where DIR is the gettext install directory, defaults to /usr/local.
 [Install GNU gettext in PHP](http://php.net/manual/en/gettext.installation.php).
 
 ## Implementation in CORAL
