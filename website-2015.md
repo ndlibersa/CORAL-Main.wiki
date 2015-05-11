@@ -1,4 +1,5 @@
 Some suggestions TBD, for the new website:
+
 1. sea animals : have them consistent (the green one for example, look left on top, and right at bottom)
 2. copyright : update the footer, switching to "Copyright 2015 Coral Steering Commitee", adding a page presenting the CSC.
 3. removing the "contact us" at the bottom (replacing it with #4)
