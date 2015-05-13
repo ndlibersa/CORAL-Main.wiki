@@ -51,6 +51,14 @@ If you use a server with Debian, you can install gettext like this:
 Another option to install this, is rebuild PHP with the option --with-gettext[=DIR] where DIR is the gettext install directory, defaults to /usr/local.
 [Install GNU gettext in PHP](http://php.net/manual/en/gettext.installation.php).
 
+### How add new languages in a module?
+
+* The first step to add a new language is create a new folder in `locale` with the code of language
+* Do the translation of the strings according to the folder structure established
+* In the file `LangCodes.php` add the new language code according to the syntax set up
+
+These are the steps to add a new language, is really easy.
+
 ## Implementation in CORAL
 The implementation of i18n in Coral will use all those tools.
 Here are the steps:
