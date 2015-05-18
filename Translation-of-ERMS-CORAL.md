@@ -53,9 +53,11 @@ Another option to install this, is rebuild PHP with the option --with-gettext[=D
 
 ### How add new languages in a module?
 
-* The first step to add a new language is create a new folder in `locale` with the code of language
+* The first step to add a new language is create a new folder in `locale` with the code of language where the translation will be found.
 * Do the translation of the strings according to the folder structure established
-* In the file `LangCodes.php` add the new language code according to the syntax set up
+* In the file `LangCodes.php` add the new language code according to the syntax set up. 
+
+For example, if I would add the Spanish language, in the method `getLaunguage` I must add `'es'=>'es_ES'` and in `getNameLang`: `'es'=>_('Spanish')`.
 
 These are the steps to add a new language, is really easy.
 
