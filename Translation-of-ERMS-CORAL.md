@@ -61,6 +61,53 @@ For example, if I would add the Spanish language, in the method `getLaunguage` I
 
 These are the steps to add a new language, is really easy.
 
+### How add new locales in the system?
+
+If you have added all files and folders, but the translation does not work, is a small problem in the system, very simple to resolve.
+GNU gettext use a function named `setlocale()`, this function use a variable of the system named `locale`, which is used to recognize the language for default in the system. To know how is the language in my system I must write in a console:
+
+`locale -a`
+
+This console command lists all languages are configured in the system, for example:
+
+* `C`
+* `C.UTF-8`
+* `en_US`
+* `en_US.iso88591`
+* `en_US.iso885915`
+* `en_US.utf8`
+* `POSIX`
+
+If you use a server with a distribution Debian, you can add a new locale with the next console command:
+
+`dpkg-reconfigure locales`
+
+This command displays a menu with all locales, where you must select the locales to add (with the space bar you can select a locale). After selecting the locales, you must select the locale for default.
+
+**Note:** If you don't want to change the locale for default in the system, you must select `Ok` without changing anything in the second menu.
+We recommended adding the locales with `utf8` because is more extensive if you will use the special characters for the translation.
+
+The last step is verify if the locale was added in the system with the console command: `locale -a`
+
+I added French and the console displays:
+
+* `C`
+* `C.UTF-8`
+* `en_US`
+* `en_US.iso88591`
+* `en_US.iso885915`
+* `en_US.utf8`
+* `fr_FR.utf8`
+* `POSIX`
+
+And that's all, if you have changed the locale for default, you must reboot the system to apply the change.
+
+**Helpful links**
+
+* [Add locales in Debian](https://people.debian.org/~schultmc/locales.html).
+* [Add locales in RedHat 7](https://access.redhat.com/solutions/974273).
+* [Add locales in CentOS 6](http://www.server-world.info/en/note?os=CentOS_6&p=locale).
+
 ## Implementation in CORAL
 The implementation of i18n in Coral will use all those tools.
 Here are the steps:
