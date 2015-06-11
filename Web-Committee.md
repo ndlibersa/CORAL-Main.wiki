@@ -1,6 +1,6 @@
 ### What is the Web Committee?
 
-The web committee consists of the individuals and libraries that have decided to contribute their time to maintaining and improving the coral website. There is a level of commitment made to this work which in turn gives the committee members the authority to plan and manage coral's public web presence. It is our attempt at sharing ownership among interested and motivated parties without having to rely on just one institution to manage all of the work.
+The web committee consists of the individuals and libraries that have decided to contribute their time to maintaining and improving the coral website. The committee has the authority to plan and manage coral's public web presence. The Steering Committee will offer advice and suggestions as the Web Committee does their work and will be required to sign off on major changes.
 
 ### Who is on the committee?
 
@@ -18,3 +18,6 @@ Anyone with a desire to contribute, and the time to do so, is welcome to join. J
 
 ### What does the committee do?
 
+* Manages the CORAL website (coral-erm.org) and makes decisions on features and content.
+* Assess CORAL's public web presence, designs and implements improvements.
+* Reports regularly to the Steering Committee and integrates Steering Committee feedback.
