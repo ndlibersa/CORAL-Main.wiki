@@ -10,6 +10,7 @@ Current members are as follows. [as of 6/11/2015]
 * Annie Erdmann, Simmons College
 * Ben Heet, TRLN
 * Katherine Landry, SHSU
+* David Malone, Wheaton College
 * Paul Poulain, BibLibre
 * Pierre Vandekerckhove, BibLibre
 * Scott Vieira, Rice
