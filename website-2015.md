@@ -6,7 +6,7 @@ Some suggestions TBD, for the new website:
 4. adding a support page, with 2 parts:
     4a- community support : link to the mailing list
     4b- paid support : link to the BibLibre webpage dedicated to Coral (http://biblibre.com/en/solutions/coral)
-5. Adding on the main page that CORAL mean (Centralized Online Resources Acquisition and Licensing), as told on the homepage of the software
+5. Adding on the main page that CORAL means (Centralized Online Resources Acquisition and Licensing), as told on the homepage of the software
 6. Remove all "text images", like "Welcome to a flexible, innovative and intuitive ERMS"
 7. create a multilingual version of the website (I'll take care of the french), by translating all Drupal articles to languages. Adding a language sorter at bottom
 8. rewrite the About page : say it's been started by UND, and is now managed by a worldwide community. separate more clearly functional / technical / licence paragraph
