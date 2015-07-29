@@ -6,7 +6,6 @@ The steering committee consists of the individuals and libraries that have decid
 
 Current members are as follows. [as of 2/20/2015]
 
-* Robin Schaaf, Notre Dame (Developer)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Remington Steed, Calvin College (Developer)
