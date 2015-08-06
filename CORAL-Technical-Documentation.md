@@ -131,8 +131,7 @@ suffix
 Installation can occur in one of two ways – either through the web installation script or manually.  Web 
 installation will provide advantages over manual installation because it will check MySQL privileges and PHP version.
 
-When you first download the scripts, it is recommended to place each one into a parent `/coral/` directory
-if your server is sharing space with other applications.  This is optional but it helps group all of the coral applications together. 
+When you first [download the scripts](http://coral-erm.org/download), it is recommended to place each one into a parent `/coral/` directory if your server is sharing space with other applications.  This is optional but it helps group all of the coral applications together. 
 
 For example you may have:  
 ```
