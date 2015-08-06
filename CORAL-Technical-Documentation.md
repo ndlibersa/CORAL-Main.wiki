@@ -167,10 +167,8 @@ database and reset to original data load!**
 Install database tables 
 
 1. Create new database schema (recommended name is `coral_modulename_prod`) 
-2. Open SQL file in `/coral/modulename/install/create_tables_data.sql` and replace 
-`_DATABASE_NAME_` with your new database schema name 
-3. Run SQL file 
-4. Manually add an admin user into User table – this is required for the first person to administer 
+1. Apply the SQL file to your new database
+1. Manually add an admin user into User table – this is required for the first person to administer 
 users.   
     1. Open your MySQL client 
     1. Navigate to your database (`coral_modulename_prod`) and to the User table 
