@@ -47,3 +47,43 @@ It's a report of:
 
 # Parent resources import rules
   - If a parent resource is specified for a given resource, the import tool will check if the parent resource already exists. If not, it will be created. In both cases, the resource will be attached to it.
+
+# Pending (pull request #57)
+## Resource import
+Improvement:
+When a resource is imported, it is created if it doesn't already exist with the same parent. So a resource can be duplicated.
+ 
+## Import Tool
+Import tool is common for all types of import (csv and GOKb for now).
+ 
+To use it, you need to operate a pretreatment on your data to call ImportTool->addResource($datas, $identifiers).
+ 
+- $datas must be an array in which keys are resource attributes names and values are corresponding text, except for organizations, aliases, parent and resource type (see following section).
+ 
+- $identifiers must be an array in which keys are the identifier type (optionnal), if there is no key, identifiers will be treated as ISxN.
+	
+### Datas array:
+	
+All resource object attributes can be considered as key in this array and values  as the content of this attributes, except organization and aliases.
+example : $datas['titleText'] = "name of the resource";
+
+Organizations and aliases treatement are pretty different:
+$datas['organization'] and $datas['alias'] are arrays:
+
+##### Organizations:
+This array has to be like that:  'role' => "org name"
+
+example: $datas['organization'] = array [ 'provider' => "provider name" , 'platform' => "platform name"];
+									  
+##### Aliases:
+This array has to be like that: 'type of alias' => array ["name"]
+
+example: $datas['alias'] = array [ 'alternateName' => array [ "alternate name 1" , "alternate name 2"  ], 'nameChange' => array [ "old name 1" , "old name 2" ] ]
+	
+##### Parent resource:
+resource->parentResource doesn't exist as an attribute but, if there is a parent, you must add it in $datas like this : $datas['parentResource'] = "parent name";
+	
+##### Resource type:
+Same as parent, resource->resourceType doesn't exist as an attribute but you must add it in $datas like this : $datas['resourceType'] = "type of the resource";
+	
+
