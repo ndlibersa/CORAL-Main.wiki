@@ -327,7 +327,7 @@ that version change.
 
 As with the Installation, you have two choices for how to upgrade – either manually or web install.   
 
-For the web install, go to `/install/upgrade.php` and follow the instructions on the screen.  
+For the web install, go to `/install/update.php` and follow the instructions on the screen.  
 
 For the manual install, refer to the `UPGRADE_README` file in the install directory for instructions on 
 how to upgrade – instructions may be different depending on what types of changes are included with 
