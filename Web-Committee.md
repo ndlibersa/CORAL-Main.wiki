@@ -14,7 +14,7 @@ Current members are as follows. [as of 6/11/2015]
 * David Malone, Wheaton College
 * Paul Poulain, BibLibre
 * Pierre Vandekerckhove, BibLibre
-* Scott Vieira, Rice
+* Scott Vieira (Chair), Rice
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
