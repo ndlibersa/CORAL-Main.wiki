@@ -4,7 +4,7 @@ The web committee consists of the individuals and libraries that have decided to
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 6/11/2015]
+Current members are as follows. [as of 8/15/2015]
 
 * Nathan Ahlstrom
 * Tuya Dutton, VCSU
@@ -13,6 +13,7 @@ Current members are as follows. [as of 6/11/2015]
 * Katherine Landry, SHSU
 * David Malone, Wheaton College
 * Paul Poulain, BibLibre
+* Yan Song, NCSU
 * Pierre Vandekerckhove, BibLibre
 * Scott Vieira (Chair), Rice
 
