@@ -12,7 +12,6 @@ Current members are as follows. [as of 2/20/2015]
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library (Associate Director)
 * Benjamin Heet, TRLN (Technology Program Officer)
-* Magnus Norberg, LTU (Digital Services Librarian)
 * Steve Oberg, Wheaton College (Assistant Professor of Library Science)
 * Kelly Drake, Fenway Libraries Online (Systems Librarian)
 * Paul Hoffman, Fenway Libraries Online (Developer)
