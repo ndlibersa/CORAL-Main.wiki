@@ -16,7 +16,7 @@ For data models and the MySQL Workbench file, refer to http://coral-erm.org/docu
 
 ### Server-side scripting 
 
-PHP 5 is a requirement for CORAL since it uses Object Oriented code.  If you are unsure whether you’re
+A [supported version of PHP 5](http://php.net/supported-versions.php) is a requirement for CORAL since it uses Object Oriented code.  If you are unsure whether you’re
 running PHP 5, be sure to install using the web installation script since it will validate your version.  See 
 Installation section, below. 
 
