@@ -4,19 +4,23 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 2/20/2015]
+Current members: [as of 11/9/2015]
 
-* Eric Hartnett, Texas A&M (Electronic Resources Librarian)
-* Doug Hahn, Texas A&M (Developer)
-* Remington Steed, Calvin College (Developer)
-* Katherine Swart, Calvin College (Collection Development Librarian)
-* Emma Cryer, Duke Medical Center Library (Associate Director)
-* Benjamin Heet, TRLN (Technology Program Officer)
-* Steve Oberg, Wheaton College (Assistant Professor of Library Science)
-* Kelly Drake, Fenway Libraries Online (Systems Librarian)
-* Paul Hoffman, Fenway Libraries Online (Developer)
-* Paul Poulain, BibLibre
-* Matthias Meusburger, BibLibre (Developer)
+Eric Hartnett, Texas A&M (Electronic Resources Librarian)
+Doug Hahn, Texas A&M (Developer)
+Remington Steed, Calvin College (Developer)
+Katherine Swart, Calvin College (Collection Development Librarian)
+Emma Cryer, Duke Medical Center Library (Associate Director)
+Benjamin Heet, TRLN (Technology Program Officer)
+Steve Oberg, Wheaton College (Assistant Professor of Library Science)
+Jeffrey Mudge, Wheaton College (Developer)
+Scott Vieira, Rice University (Chair of Web Committee)
+
+Affiliate Members:
+
+Paul Poulain, BibLibre
+Matthias Meusburger, BibLibre (Developer)
+Carla Clark, SirsiDynix (Product Manager)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
