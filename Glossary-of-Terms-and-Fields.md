@@ -1,4 +1,4 @@
-![](http://coral-erm.org/wp-content/uploads/2015/07/coral.png)
+![CORAL logo](http://coral-erm.org/wp-content/uploads/2015/07/coral.png)
 
 This glossary is a work in progress and is based on work done by the Calvin College Hekman Library, Fenway Libraries Online and the Steering Committee.
 
