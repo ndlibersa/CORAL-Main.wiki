@@ -6,7 +6,7 @@ The web committee consists of the individuals and libraries that have decided to
 
 Current members are as follows. [as of 8/15/2015]
 
-* Nathan Ahlstrom
+* Nathan Ahlstrom, Medtronic
 * Tuya Dutton, VCSU
 * Annie Erdmann, Simmons College
 * Ben Heet, TRLN
