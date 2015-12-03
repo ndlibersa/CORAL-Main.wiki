@@ -17,7 +17,7 @@ Current members are as follows. [as of 8/15/2015]
 * Pierre Vandekerckhove, BibLibre
 * Scott Vieira (Chair), Rice
 
-Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
+Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [CORAL Web Committee](mailto:CORAL-WEB@LISTSERV.ND.EDU) or the [CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
 ### What does the committee do?
 
