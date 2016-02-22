@@ -12,6 +12,7 @@ Current members are as follows. [as of 8/15/2015]
 * Ben Heet, TRLN
 * Katherine Landry, SHSU
 * David Malone, Wheaton College
+* Lauren Mueller, Rice
 * Paul Poulain, BibLibre
 * Yan Song, NCSU
 * Pierre Vandekerckhove, BibLibre
