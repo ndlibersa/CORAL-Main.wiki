@@ -4,7 +4,7 @@ The web committee consists of the individuals and libraries that have decided to
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 8/15/2015]
+Current members are as follows. [as of 2/22/2016]
 
 * Nathan Ahlstrom, Medtronic
 * Tuya Dutton, VCSU
