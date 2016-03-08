@@ -3,6 +3,7 @@
 The following pages are recommended reading for anyone new to setting up the SUSHI functionality in CORAL.
 
 * [NISO SUSHI Tools and Other Aids](http://www.niso.org/workrooms/sushi/tools/)
+* [Known SUSHI Compliant Vendors](http://www.niso.org/workrooms/sushi/registry_server/)
 * [SUSHI Starters Project](http://cclibweb-4.dmz.cranfield.ac.uk/projects/sushistarters/)
 
 **Confirmed Providers**
